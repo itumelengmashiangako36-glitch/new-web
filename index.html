@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142331">
+<meta name="description" content="Discover Grand West Estate in Andeon, Pretoria: secure estate living, family-friendly shared spaces and modern homes.">
+<title>Grand West Estate | A Place to Belong</title>
+<style>
+:root{--navy:#142331;--navy2:#203849;--gold:#c9a66b;--cream:#f7f5f0;--ink:#17232d;--muted:#65727c;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+.topline{background:#0d1821;color:#e8e4dd;text-align:center;padding:8px 14px;font-size:11px;letter-spacing:.15em}
+header{position:sticky;top:0;z-index:20;background:rgba(20,35,49,.98);color:#fff;box-shadow:0 5px 22px #0002}.nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;letter-spacing:.12em;font-size:13px}.brand img{width:72px;height:48px;object-fit:contain}
+nav{display:flex;gap:22px;font-size:11px;letter-spacing:.1em;font-weight:bold}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#142331;padding:13px 19px;font-size:11px;font-weight:bold;letter-spacing:.1em;border:0;cursor:pointer}.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.hero{min-height:660px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(8,19,28,.86),rgba(8,19,28,.42)),url('https://lh5.googleusercontent.com/p/AF1QipNktpnP5mIhhc_5baiMwDz8jtfKbbUJ81Hxg6bN=w1200-h850-k-no') center/cover}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:100px 24px}.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:bold}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.15}h1{font-size:clamp(48px,7vw,82px);max-width:760px;margin:18px 0}h2{font-size:clamp(34px,4.5vw,48px);margin:10px 0 16px}
+.hero p{font-size:18px;max-width:600px;color:#eee;margin-bottom:30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.stats{background:var(--cream);padding:24px 20px}.stats-in{max-width:1050px;margin:auto;display:flex;justify-content:space-around;gap:18px;flex-wrap:wrap;text-align:center}.stat strong{display:block;color:#9b7842;font:30px Georgia,serif}.stat span{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.section{padding:82px 22px}.container{max-width:1120px;margin:auto}.heading{text-align:center;max-width:720px;margin:0 auto 42px}.heading p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}.about img{height:440px;border-radius:3px}.about p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.tile{background:#fff;border:1px solid #e9e5dc}.tile img{height:220px}.tile .pad{padding:21px}.tile h3{font-size:24px;margin:0 0 8px}.tile p{color:var(--muted);font-size:14px;margin:0}
+.soft{background:var(--cream)}.safety{background:var(--navy);color:white}.safety .heading p{color:#d2d9df}.safety-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.safety-card{border:1px solid #ffffff2b;padding:25px}.safety-card .symbol{font-size:27px;color:var(--gold)}.safety-card h3{font-size:22px;margin:9px 0}.safety-card p{color:#d1d9df;font-size:14px}
+.notice{background:#fff7e8;border-left:4px solid var(--gold);padding:18px 20px;color:#594a32;font-size:13px;margin-top:24px}
+.gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:210px 210px;gap:12px}.gallery img{height:100%;border-radius:3px}.gallery img:first-child{grid-row:span 2}
+.complaints{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}.complaint-panel{background:#fff;border:1px solid #e9e2d7;padding:28px}.response{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #eee;font-size:14px}.response b{color:#876a3d;text-align:right}.small{font-size:12px;color:var(--muted)}
+form{display:grid;gap:12px}label{font-size:11px;letter-spacing:.08em;font-weight:bold}input,select,textarea{width:100%;padding:12px;border:1px solid #d9d6cf;font:14px Arial;background:white}textarea{min-height:95px;resize:vertical}
+.location{display:grid;grid-template-columns:1fr 1fr;gap:28px}.location iframe{width:100%;height:390px;border:0}.location-info{background:var(--cream);padding:28px}.location-info p{color:var(--muted)}
+footer{background:#0d1821;color:#d1d7dc;text-align:center;padding:36px 20px;font-size:12px}footer strong{color:var(--gold);letter-spacing:.15em}
+@media(max-width:800px){nav{display:none}.about,.complaints,.location{grid-template-columns:1fr}.about img{height:310px}.grid3,.safety-grid{grid-template-columns:1fr 1fr}.hero{min-height:560px}}
+@media(max-width:560px){.section{padding:60px 17px}.grid3,.safety-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px 150px}.gallery img:first-child{grid-row:auto;grid-column:span 2}.hero-inner{padding:72px 20px}.brand{font-size:11px}.brand img{width:58px}}
+</style>
+</head>
+<body>
+<div class="topline">607 FRED MESSENGER AVENUE · ANDEON AH · PRETORIA</div>
+<header><div class="nav">
+<a class="brand" href="#home"><img src="images/grand-west-logo.svg" alt="Grand West Estate logo"><span>GRAND WEST ESTATE</span></a>
+<nav><a href="#estate">THE ESTATE</a><a href="#homes">HOMES</a><a href="#safety">SAFETY</a><a href="#families">FAMILY LIFE</a><a href="#complaints">RESIDENT CARE</a><a href="#location">LOCATION</a></nav>
+<a class="btn" href="#contact">ENQUIRE</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">Thoughtful estate living · Pretoria</div>
+<h1>A place to belong.<br><span style="color:var(--gold)">A place to feel at home.</span></h1>
+<p>Discover a welcoming residential community in Andeon, with controlled access, shared outdoor spaces and room for family life.</p>
+<div class="actions"><a class="btn" href="#estate">DISCOVER THE ESTATE</a><a class="btn ghost" href="#contact">MAKE AN ENQUIRY</a></div>
+</div></section>
+<div class="stats"><div class="stats-in">
+<div class="stat"><strong>4.5 / 5</strong><span>Google rating</span></div>
+<div class="stat"><strong>192</strong><span>Google reviews</span></div>
+<div class="stat"><strong>Family</strong><span>Friendly facilities</span></div>
+<div class="stat"><strong>Andeon</strong><span>Pretoria, Gauteng</span></div>
+</div></div>
+
+<section class="section" id="estate"><div class="container about">
+<img src="https://lh5.googleusercontent.com/p/AF1QipPJwMeia7lsjYx588feRMBNT5Q5gt9gU44ATHxq=w1000-h750-k-no" alt="Residential buildings and shared grounds at Grand West Estate">
+<div><div class="eyebrow">Welcome to Grand West</div><h2>Comfortable living, connected community.</h2>
+<p>Grand West Estate is a residential community at 607 Fred Messenger Avenue in Andeon AH, Pretoria. Resident and visitor feedback often highlights a peaceful atmosphere, well-kept surroundings and a strong sense of security.</p>
+<p>Whether you are looking for a place to settle, a practical home close to everyday amenities, or a family-friendly environment, explore what the estate has to offer.</p>
+</div></div></section>
+
+<section class="section soft" id="homes"><div class="container"><div class="heading"><div class="eyebrow">Homes & everyday comfort</div><h2>Designed for practical living</h2><p>Property listings within the estate describe apartment and townhouse layouts. Exact features differ by unit, so confirm details with the relevant owner or agent.</p></div>
+<div class="grid3">
+<article class="tile"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Illustrative modern open-plan living room"><div class="pad"><h3>Open-plan living</h3><p>Some listed units feature connected kitchen and lounge spaces with natural light.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Illustrative modern townhouse exterior"><div class="pad"><h3>Townhouse-style homes</h3><p>Listings describe modern apartment and townhouse options with practical layouts.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Illustrative contemporary kitchen"><div class="pad"><h3>Modern kitchens</h3><p>Some advertised units include built-in cupboards and gas stoves.</p></div></article>
+</div><p class="small">Interior and home-style images above are illustrative examples, not verified photographs of a specific Grand West unit.</p>
+</div></section>
+
+<section class="section" id="safety"><div class="container"><div class="heading"><div class="eyebrow">Peace of mind matters</div><h2>Security-conscious estate living</h2><p>Resident feedback and property advertisements describe controlled visitor access and security measures. Specific systems and staffing should be confirmed with estate management.</p></div>
+<div class="safety-grid">
+<div class="safety-card"><div class="symbol">◈</div><h3>Controlled access</h3><p>Reviews describe visitors being checked in and resident approval being requested before entry.</p></div>
+<div class="safety-card"><div class="symbol">⌖</div><h3>Security presence</h3><p>Listings describe a security-controlled complex. Confirm current guard coverage, operating procedures and emergency contacts with management.</p></div>
+<div class="safety-card"><div class="symbol">▣</div><h3>Community awareness</h3><p>A well-informed community can support safety. Residents and visitors should follow estate access rules and report concerns promptly.</p></div>
+</div>
+<div class="notice"><b>Safety note:</b> No residential estate can guarantee that incidents will never occur. This page describes reported features and feedback, not a guarantee of absolute safety.</div>
+</div></section>
+
+<section class="section soft" id="families"><div class="container"><div class="heading"><div class="eyebrow">Room for little adventures</div><h2>Family-friendly shared spaces</h2><p>Reviews and property information mention outdoor spaces where children and families can spend time together.</p></div>
+<div class="grid3">
+<article class="tile"><img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=900&q=85" alt="Illustrative children's playground"><div class="pad"><h3>Children's play area</h3><p>Reported features include a jungle gym and trampolines for children to enjoy.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85" alt="Illustrative outdoor soccer field"><div class="pad"><h3>Soccer & outdoor play</h3><p>Resident feedback mentions an in-estate football or soccer play area.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Illustrative green outdoor space"><div class="pad"><h3>Open green spaces</h3><p>Shared outdoor areas offer room to get fresh air and enjoy the community environment.</p></div></article>
+</div>
+<div class="notice"><b>Children's safety:</b> Play areas are shared spaces, not childcare facilities. Children should be supervised by a responsible adult. Check equipment condition, age suitability, estate rules and any restricted areas before play.</div>
+</div></section>
+
+<section class="section"><div class="container"><div class="heading"><div class="eyebrow">A closer look</div><h2>Estate photo gallery</h2><p>Exterior photographs associated with Grand West Estate's public listing.</p></div>
+<div class="gallery">
+<img src="https://lh5.googleusercontent.com/p/AF1QipNktpnP5mIhhc_5baiMwDz8jtfKbbUJ81Hxg6bN=w1000-h750-k-no" alt="Grand West Estate residential exterior">
+<img src="https://lh5.googleusercontent.com/p/AF1QipOZdJTzu0HFtgSQWpDME3vF_Aie_yUlaJnYY1p8=w700-h550-k-no" alt="Grand West Estate courtyard">
+<img src="https://lh5.googleusercontent.com/p/AF1QipMEZUiZMRbFrXiOGnFa6KOFVZK_0OH3M8NJj1w2=w700-h550-k-no" alt="Grand West Estate buildings and grounds">
+<img src="https://lh5.googleusercontent.com/p/AF1QipOXejIQ6TdiyQHemxZw4t3-kU8bBZm-GB4zytKS=w700-h550-k-no" alt="Grand West Estate open green space">
+<img src="https://lh5.googleusercontent.com/p/AF1QipN3NurE48esefh7Tk1TwZ2AP-at6TTXNWXHdlr7=w700-h550-k-no" alt="Grand West Estate parking and buildings">
+</div><p class="small">Before commercial publication, obtain permission to reuse these listing photographs and replace them with original, high-resolution images supplied by the estate where possible.</p>
+</div></section>
+
+<section class="section" id="complaints"><div class="container"><div class="heading"><div class="eyebrow">Resident care & communication</div><h2>Your concerns deserve attention</h2><p>A clear reporting process helps management track issues, communicate progress and close the loop with residents.</p></div>
+<div class="complaints">
+<div><h3 style="font:30px Georgia,serif">Proposed response standards</h3><p class="small">These are suggested service targets for management approval, not currently verified estate policies.</p>
+<div class="response"><span>Immediate danger or security emergency</span><b>Call security / emergency services immediately</b></div>
+<div class="response"><span>Urgent utility or safety fault</span><b>Acknowledge within 1 hour</b></div>
+<div class="response"><span>General maintenance issue</span><b>Acknowledge within 1 working day</b></div>
+<div class="response"><span>Standard complaint</span><b>Target update / resolution in 3–5 working days</b></div>
+<p class="small">Complex repairs, supplier delays or municipal faults may take longer. Management should provide progress updates and an estimated next step.</p>
+</div>
+<div class="complaint-panel"><h3 style="font:27px Georgia,serif;margin-top:0">Prepare a complaint report</h3>
+<p class="small">Complete the details, then copy the report and submit it through the estate's official management channel. This demo does not transmit or store complaints.</p>
+<form id="complaintForm">
+<div><label for="resident">RESIDENT / UNIT DETAILS</label><input id="resident" required placeholder="Name and unit number"></div>
+<div><label for="type">COMPLAINT CATEGORY</label><select id="type"><option>Maintenance</option><option>Electricity / utilities</option><option>Security / access</option><option>Cleaning / waste</option><option>Noise / neighbours</option><option>Child / play area safety</option><option>Other</option></select></div>
+<div><label for="urgency">URGENCY</label><select id="urgency"><option>Standard</option><option>Urgent</option><option>Immediate safety concern</option></select></div>
+<div><label for="details">WHAT HAPPENED?</label><textarea id="details" required placeholder="Describe the issue, when it started and where it occurred"></textarea></div>
+<button class="btn" type="submit">PREPARE COMPLAINT TEXT</button>
+</form><p id="complaintOutput" class="small" aria-live="polite"></p>
+</div></div></div></section>
+
+<section class="section soft" id="location"><div class="container"><div class="heading"><div class="eyebrow">Find your way home</div><h2>Located in Andeon, Pretoria</h2><p>607 Fred Messenger Avenue, Andeon AH, Pretoria, 0183, South Africa.</p></div>
+<div class="location">
+<div class="location-info"><div class="eyebrow">Grand West Estate</div><h3 style="font:30px Georgia,serif">A connected Pretoria address</h3><p>Use the map to plan your route to the estate. Visitor access may be controlled; contact the resident or estate management before arriving.</p><p><b>Address</b><br>607 Fred Messenger Ave<br>Andeon AH, Pretoria, 0183<br>South Africa</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=607+Fred+Messenger+Ave+Andeon+AH+Pretoria+0183" target="_blank" rel="noopener">GET DIRECTIONS</a></div>
+<iframe title="Map showing Grand West Estate" loading="lazy" src="https://www.google.com/maps?q=607%20Fred%20Messenger%20Ave%2C%20Andeon%20AH%2C%20Pretoria%2C%200183&output=embed"></iframe>
+</div></div></section>
+
+<section class="section" id="contact"><div class="container" style="text-align:center;max-width:760px"><div class="eyebrow">Connect with estate management</div><h2>Want to know more?</h2><p class="small">No official management phone number, email address or enquiry contact was provided for this draft. Add the verified contact details here before publishing so prospective residents know exactly where to enquire and residents know where to report issues.</p></div></section>
+</main>
+<footer><strong>GRAND WEST ESTATE</strong><br>A place to belong. A place to feel at home.<br><br>607 Fred Messenger Avenue, Andeon AH, Pretoria, 0183, South Africa<br><br>© <span id="year"></span> Grand West Estate · Website concept</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('complaintForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const report='GRAND WEST ESTATE – RESIDENT COMPLAINT\\nResident / unit: '+document.getElementById('resident').value+
+ '\\nCategory: '+document.getElementById('type').value+'\\nUrgency: '+document.getElementById('urgency').value+
+ '\\nDetails: '+document.getElementById('details').value;
+ const out=document.getElementById('complaintOutput');
+ out.textContent=report+'\\n\\nCopy this text and submit it through the estate management’s official reporting channel.';
+ if(navigator.clipboard && window.isSecureContext){navigator.clipboard.writeText(report).then(()=>{out.textContent+='\\n\\nComplaint text copied to clipboard.';}).catch(()=>{});}
+});
+</script>
+</body></html>
